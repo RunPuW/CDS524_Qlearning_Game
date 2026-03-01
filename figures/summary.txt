@@ -1,0 +1,7 @@
+Model Comparison Summary
+============================================================
+Vanilla DQN                  | mean=1556.3, std=385.8, median=1491.5, max=4074, >500=100.0%, seed_std=20.4
+Full DQN                     | mean=1367.3, std=390.8, median=1359.0, max=2900, >500=96.0%, seed_std=19.7
+Full DQN + Shaped Reward     | mean=1285.1, std=390.3, median=1315.5, max=2742, >500=96.6%, seed_std=18.5
+Double DQN                   | mean=1219.5, std=340.1, median=1236.0, max=2765, >500=99.8%, seed_std=34.4
+Dueling DQN                  | mean=338.8, std=249.1, median=209.0, max=1674, >500=20.0%, seed_std=15.2

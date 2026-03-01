@@ -1,0 +1,36 @@
+python .\evaluate.py single `
+  --model .\checkpoints\double_dqn `
+  --which best `
+  --episodes 100 `
+  --seeds 0 1 2 `
+  --output .\results\double_dqn\double_dqn_best_eval.json
+  
+python .\evaluate.py single `
+  --model .\checkpoints\dueling_dqn `
+  --which final `
+  --episodes 100 `
+  --seeds 0 1 2 `
+  --output .\results\bestORfinal\dueling_dqn\dueling_dqn_final_eval.json
+  
+python .\evaluate.py single `
+  --model .\checkpoints\full_dqn `
+  --which final `
+  --episodes 100 `
+  --seeds 0 1 2 `
+  --output .\results\bestORfinal\full_dqn\full_dqn_final_eval.json
+  
+python .\evaluate.py single `
+  --model .\checkpoints\full_dqn_shaped `
+  --which best `
+  --episodes 100 `
+  --seeds 0 1 2 `
+  --output .\results\bestORfinal\full_dqn\full_dqn_shaped_best_eval.json
+  
+python .\evaluate.py single `
+  --model .\checkpoints\full_dqn_shaped `
+  --which final `
+  --episodes 100 `
+  --seeds 0 1 2 `
+  --output .\results\bestORfinal\full_dqn\full_dqn_shaped_final_eval.json
+  
+D:\Anaconda2025\envs\milvus\python.exe E:\ChromeDinoDQN\play.py ai --model E:\ChromeDinoDQN\checkpoints\full_dqn_shaped\final_model.pth

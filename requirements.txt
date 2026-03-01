@@ -1,0 +1,13 @@
+# Chrome Dino DQN - Requirements
+# Core (Phase 1)
+numpy>=1.24.0
+
+# Phase 2+ (DQN training)
+torch>=2.0.0
+
+# Phase 7+ (Visualization & Rendering)
+matplotlib>=3.7.0
+pygame>=2.5.0
+
+# Optional (training monitoring)
+# tensorboard>=2.13.0

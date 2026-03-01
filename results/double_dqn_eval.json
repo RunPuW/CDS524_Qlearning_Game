@@ -1,0 +1,9 @@
+{
+  "mean_score": 1186.98,
+  "std_score": 372.4456733538463,
+  "median_score": 1201.5,
+  "max_score": 2403.0,
+  "score_gt_100_pct": 100.0,
+  "mean_reward": 276.49800000000096,
+  "mean_steps": 1186.98
+}
